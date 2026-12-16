@@ -37,6 +37,8 @@ button{font:inherit;color:inherit}
 .cta{display:block;width:100%;min-height:62px;border:0;border-radius:99px;background:#3a2a24;color:#fff;font-weight:900;font-size:20px;cursor:pointer;box-shadow:0 6px 0 #00000022}
 .cta:active{transform:translateY(3px);box-shadow:0 3px 0 #00000022}
 .cta.light{background:var(--sun);color:#3a2a24}
+:root[data-theme=dark] .cta{background:var(--coral)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cta{background:var(--coral)}}
 .note{font-size:13px;color:var(--sub);text-align:center;margin:10px 0 0}
 /* question */
 .top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
